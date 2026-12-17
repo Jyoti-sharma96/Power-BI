@@ -1,0 +1,40 @@
+SUMMARY - Regional Sales Pipeline, 2025
+
+Data: 100,000 synthetic (AI-generated) orders. Amounts are in INR. Sales = completed orders unless stated.
+
+HEADLINE
+- Completed sales: 125.64 crore from 83,670 orders. Average order value: 15,017.
+- Lost to cancellations and returns: 23.39 crore (15.7% of gross order value).
+- 8,401 orders cancelled, 7,929 returned.
+
+KEY INSIGHTS
+1. South is underperforming.
+   - Lowest completed sales: 21.40 crore (17.0% of total), against 38.46 crore in North.
+   - 24.69% of its orders are lost (14.26% cancelled, 10.42% returned). Other regions: 14.2-14.5%.
+   - It has both the fewest orders (19,027) and the largest revenue loss (6.80 crore).
+2. Two agents stand out on cancellations.
+   - Suresh and Vikram (South): about 18.7% cancelled. Other South agents: 10.5-12.7%.
+   - South is high even without these two, so the problem is not only individual performance.
+3. Customer dissatisfaction is concentrated in South, and in Clothing for returns.
+   - Clothing return rate is 10.92% (Furniture 8.44%, others below 7%).
+   - Kurta is the most returned product (752 returns).
+   - 170 customers returned 3 or more times.
+4. Categories.
+   - Electronics brings 57.04% of sales; Furniture 22.62%. This is a concentration risk.
+   - Grocery (2.63%) and Clothing (5.40%) contribute least and have low order values.
+   - Laptops cause the largest product revenue loss (8.38 crore).
+5. Trend: October to December are the strongest months (October peak: 14.58 crore). February is the weakest (7.84 crore).
+6. All top 5 agents by revenue are from North, which also has the most orders.
+
+SUGGESTED ACTIONS
+1. South: record a reason for every cancellation and return; audit stock, delivery time and order confirmation.
+2. Review Suresh's and Vikram's orders and coach them; compare with the process used by lower-cancellation agents.
+3. Clothing: improve size charts, product photos and quality checks, starting with Kurta, T-Shirt and Jacket.
+4. Grocery and Clothing: test bundles and minimum-basket offers, after fixing Clothing returns.
+5. Laptops, Sofas, Smartphones: confirm high-value orders before dispatch.
+6. Flag repeat returners for a service follow-up.
+7. Plan stock and staff ahead of October-December; run promotions in February, June and July.
+
+TARGET
+Bringing South's loss rate down to the level of other regions would recover roughly 2.9 crore a year
+(estimate, assuming the same order values).
