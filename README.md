@@ -1,5 +1,11 @@
 # Power BI — Dashboard Projects
 
+<div align="center">
+
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![DAX](https://img.shields.io/badge/DAX-123A5F?style=for-the-badge) ![Dashboard](https://img.shields.io/badge/Dashboard-0E6E6E?style=for-the-badge)
+
+</div>
+
 Power BI dashboards by **Jyoti Sharma** (Talent Acquisition / HR Operations, Surat, India). Each project folder contains the `.pbix` report, its dataset, screenshots and a project README.
 
 ## Dashboards
